@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="CSS/styles.css">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puno Digital - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-puno sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dorado" href="index.html">PUNO DIGITAL</a>
+            <button class="btn btn-sm btn-outline-light ms-auto me-2" id="btnModoOscuro">🌓 Modo Oscuro</button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a id="menuInicio"  class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a id="menuDestinos" class="nav-link" href="destinos.html">Destinos</a></li>
+                    <li class="nav-item"><a id="menuCultura" class="nav-link" href="cultura.html">Cultura</a></li>
+                    <li class="nav-item"><a id="menuGastronomia" class="nav-link" href="gastronomia.html">Gastronomía</a></li>
+                    <li class="nav-item"><a id="menuItinerario" class="nav-link" href="itinerario.html">Itinerario</a></li>
+                </ul>
+                <select id="idioma" onchange="cambiarIdioma()">
+                    <option value="es">Español</option>
+                    <option value="qu">Quechua</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-4 text-center p-5 bg-white rounded shadow-sm">
+        <h1 id="tituloPrincipal"  class="display-4 fw-bolder text-dark">PUNO CAPITAL FOLCLÓRICA DEL PERÚ</h1>
+         <div class="text-center mb-4">
+                <h3 id="subtituloBienvenida" class="fw-bold" style="color: #dc5314f6;">¡BIENVENIDOS A PUNO!</h3>
+            </div>
+    <p id="descripcionPrincipal" style="text-align: justify;"></pstyle>La tierra del sol y el lago! En esta página te invitamos a descubrir los encantos de esta región situada en el sur del Perú, donde la cultura, la historia y la naturaleza se combinan para ofrecer una experiencia inolvidable. Aquí encontrarás una variedad de destinos turísticos que te llevarán a explorar el lago Titicaca, el centro histórico de Puno, las ruinas de culturas antiguas, las celebraciones tradicionales y mucho más. Sumérgete en la cultura de los pueblos originarios y maravíllate con la belleza natural de la región. ¡Te invitamos a conocer Puno y a vivir una experiencia única e inolvidable!»</p>
+    </header>
+
+ <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/indexCATEDRALPUNO.webp" class="d-block w-100" alt="">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>CATEDRAL DE PUNO</h5>
+        <p>La Catedral de Puno es uno de los monumentos coloniales más importantes de la región.</p>
+      </div>
+    </div>
+
+        <div class="carousel-item">
+      <img src="images/indexVIRGEN.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>VIRGEN DE CANDELARIA</h5>
+        <p>La festividad más importante de Puno, reconocida por sus danzas, música y tradición cultural.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/indexKUNTURWASI.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>KUNTUR WASI</h5>
+        <p>Hermoso mirador turístico desde donde se puede apreciar una vista panorámica de la ciudad de Puno.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/indexTRUCHA.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>TRUCHA FRITA</h5>
+        <p>Delicioso plato típico preparado con trucha fresca del Lago Titicaca y acompañado de papas y ensalada.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/indexTAQUILE.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>ISLA DE TAQUILE</h5>
+        <p>Destino turístico famoso por sus paisajes, cultura ancestral y tejidos artesanales reconocidos mundialmente.</p>
+      </div>
+    </div>
+  </div>
+  <div class="container my-5">
+    <div class="text-center mb-4">
+        <h3 class="fw-bold" style="color: #003366;">GALERÍA DE ATRACTIVOS</h3>
+        <p class="text-muted">Generado dinámicamente desde la base de datos JSON</p>
+    </div>
+    <div id="galeria-destinos" class="row g-4"></div>
+</div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   <footer class="main-footer bg-dark text-white py-4 mt-5">
+        <div class="row justify-content-center my-4">
+                
+                <div class="col-12 col-sm-6 col-md-3 mb-3">
+                    <a href="https://www.facebook.com/profile.php?id=100078135975609" target="_blank" class="text-decoration-none fw-bold d-flex align-items-center justify-content-center" style="color: #1877F2; gap: 10px;">
+                        <i class="bi bi-facebook fs-2"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <span class="d-block small text-muted mt-1">Yasmin Jhoriko Borda</span>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-md-3 mb-3">
+                    <a href="https://www.tiktok.com/@yasminjhorikoby" target="_blank" class="text-decoration-none fw-bold d-flex align-items-center justify-content-center" id="btnTikTok" style="color: #000000; onmouseover="this.style.color='#fe2c55'" onmouseout="this.style.color='#000000'" style="gap: 10px;">
+                        <i class="bi bi-tiktok fs-2"></i>
+                        <span>TikTok</span>
+                    </a>
+                    <span class="d-block small text-muted mt-1">@yasminjhorikoby</span>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-md-3 mb-3">
+                    <a href="https://www.instagram.com/yasminyby/" target="_blank" class="text-decoration-none fw-bold d-flex align-items-center justify-content-center" style="color: #E1306C; gap: 10px;">
+                        <i class="bi bi-instagram fs-2"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <span class="d-block small text-muted mt-1">@yasmin_jyby</span>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-md-3 mb-3">
+                    <a href="https://wa.me/51951679018" target="_blank" class="text-decoration-none fw-bold d-flex align-items-center justify-content-center" style="color: #25D366; gap: 10px;">
+                        <i class="bi bi-whatsapp fs-2"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <span class="d-block small text-muted mt-1">951 679 018</span>
+                </div>
+
+            </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/script.js"></script>
+<script>
+
+function cambiarIdioma() {
+
+    let idioma = document.getElementById("idioma").value;
+
+    // ESPAÑOL
+    if(idioma === "es") {
+
+        document.getElementById("tituloPrincipal").innerHTML =
+        "PUNO CAPITAL FOLCLÓRICA DEL PERÚ";
+
+        document.getElementById("subtituloBienvenida").innerHTML =
+        "¡BIENVENIDOS A PUNO!";
+
+        document.getElementById("descripcionPrincipal").innerHTML =
+        "La tierra del sol y el lago! En esta página te invitamos a descubrir los encantos de esta región situada en el sur del Perú.";
+
+        document.getElementById("menuInicio").innerHTML =
+        "Inicio";
+
+        document.getElementById("menuDestinos").innerHTML =
+        "Destinos";
+
+        document.getElementById("menuCultura").innerHTML =
+        "Cultura";
+
+        document.getElementById("menuGastronomia").innerHTML =
+        "Gastronomía";
+
+        document.getElementById("menuItinerario").innerHTML =
+        "Itinerario";
+    }
+
+    // QUECHUA
+    if(idioma === "qu") {
+
+        document.getElementById("tituloPrincipal").innerHTML =
+        "PUNO LLAQTAPA HATUN TAKIY WASIN";
+
+        document.getElementById("subtituloBienvenida").innerHTML =
+        "¡ALLIN HAMUSQAYKI PUNOMAN!";
+
+        document.getElementById("descripcionPrincipal").innerHTML =
+        "Intipa hinallataq qochapa llaqtanman hamuy. Kaypi riqsinki Puno suyupa kawsayninta, mikhuyninta hinallataq turismonta.";
+
+        document.getElementById("menuInicio").innerHTML =
+        "Qallariy";
+
+        document.getElementById("menuDestinos").innerHTML =
+        "Puriykuna";
+
+        document.getElementById("menuCultura").innerHTML =
+        "Kawsay";
+
+        document.getElementById("menuGastronomia").innerHTML =
+        "Mikhuna";
+
+        document.getElementById("menuItinerario").innerHTML =
+        "Puriy Plan";
+    }
+
+}
+
+</script>
+</body>
+</html>

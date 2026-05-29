@@ -1,0 +1,276 @@
+/* VARIABLES GLOBALES */
+
+:root {
+--puno-azul: #005b96;
+--puno-azul-oscuro: #021220;
+--puno-dorado: #d4a373;
+--puno-gris-fondo: #f8f9fa;
+--puno-celeste-suave: #eef5f9;
+--dorado-andino: #fafbf9;
+}
+
+/* ESTILOS GENERALES */
+
+body {
+background-color: var(--puno-gris-fondo);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+transition: 0.3s;
+}
+
+/* NAVBAR PERSONALIZADA */
+
+.bg-puno {
+background-color: var(--puno-azul) !important;
+border-bottom: 3px solid var(--puno-dorado);
+}
+
+.text-dorado {
+color: var(--dorado-andino) !important;
+}
+
+/* HEADERS PRINCIPALES */
+
+.header-portal,
+.header-cultura,
+.header-gastronomia,
+.header-destinos,
+.header-itinerario {
+background:
+linear-gradient(
+rgba(4, 20, 34, 0.88),
+rgba(2, 12, 21, 0.92)
+),
+url('https://images.unsplash.com/photo-1583996260527-7c08b6f3c5aa?w=1200')
+center/cover;
+
+```
+color: #ffffff;
+padding: 60px 20px;
+border-bottom: 4px solid var(--puno-dorado);
+```
+
+}
+
+/* GRID PERSONALIZADO */
+
+.grid-puno,
+.grid-atractivos {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+gap: 25px;
+}
+
+/* TARJETAS PERSONALIZADAS */
+
+.card-gastronomia,
+.card-plato,
+.card-destino {
+border: 1px solid #e3e6f0;
+background-color: #ffffff;
+border-radius: 8px;
+transition:
+transform 0.2s ease,
+box-shadow 0.2s ease;
+}
+
+.card-gastronomia:hover,
+.card-plato:hover,
+.card-destino:hover {
+transform: translateY(-5px);
+
+```
+box-shadow:
+    0 8px 15px rgba(0,0,0,0.1);
+```
+
+}
+
+/* MAPA  */
+
+#mapa-puno {
+height: 450px;
+width: 100%;
+border-radius: 15px;
+
+```
+box-shadow:
+    0 4px 15px rgba(0,0,0,0.15);
+
+border: 3px solid var(--puno-azul);
+
+z-index: 1;
+```
+
+}
+
+/* BADGES  */
+
+.badge-puno {
+background-color: #b83b1d;
+color: white;
+}
+
+/* BOTONES */
+
+.btn-puno {
+background-color: var(--puno-azul);
+color: #ffffff;
+border: none;
+
+```
+transition: all 0.3s ease;
+```
+
+}
+
+.btn-puno:hover {
+background-color: var(--puno-azul-oscuro);
+color: var(--puno-dorado);
+
+```
+transform: translateY(-2px);
+```
+
+}
+
+/* PANEL LATERAL */
+
+.sidebar-calculadora {
+top: 90px;
+
+```
+background-color:
+    var(--puno-celeste-suave);
+
+border: 2px solid #cbdbe5;
+
+border-radius: 8px;
+```
+
+}
+
+/* MODO OSCURO GENERAL Y PERSONALIZADO 🌓 */
+
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #f8f9fa !important;
+}
+
+/* Aquí agregamos todas tus tarjetas personalizadas de Puno */
+body.dark-mode .card,
+body.dark-mode .card-destino,
+body.dark-mode .card-gastronomia,
+body.dark-mode .card-plato,
+body.dark-mode .sidebar-calculadora {
+    background-color: #1e1e1e !important;
+    color: #f8f9fa !important;
+    border: 1px solid #333333 !important;
+}
+
+/* Forzar que los textos pequeños cambien a gris claro en la oscuridad */
+body.dark-mode p,
+body.dark-mode .text-muted,
+body.dark-mode .card-text {
+    color: #b0b0b0 !important;
+}
+
+/* Forzar que las etiquetas h5 de tus tarjetas se lean bien */
+body.dark-mode h5.card-title,
+body.dark-mode h5 {
+    color: #f0ad4e !important; /* Dorado Puneño */
+}
+
+/* Cambiar la barra de navegación a negro */
+body.dark-mode .navbar,
+body.dark-mode .bg-puno {
+    background-color: #000000 !important;
+    border-bottom: 3px solid #f0ad4e !important;
+}
+
+/* BOTÓN SCROLL TOP */
+
+#btnScrollTop {
+position: fixed;
+
+```
+bottom: 20px;
+right: 20px;
+
+display: none;
+
+z-index: 1000;
+```
+
+}
+
+/* FOOTER */
+
+footer {
+background-color: #212529;
+color: white;
+}
+
+/* CARRUSEL */
+
+.carousel img {
+height: 500px;
+object-fit: cover;
+}
+
+.carousel-caption {
+background-color: rgba(0,0,0,0.45);
+border-radius: 10px;
+padding: 15px;
+}
+
+/* FORMULARIOS */
+
+form .form-control:focus {
+border-color: var(--puno-azul);
+
+```
+box-shadow:
+    0 0 0 0.2rem rgba(0, 91, 150, 0.25);
+```
+
+}
+
+/* RESPONSIVE
+ */
+
+@media (max-width: 768px) {
+
+```
+.carousel img {
+    height: 280px;
+}
+
+#mapa-puno {
+    height: 300px;
+}
+
+.header-portal,
+.header-cultura,
+.header-gastronomia,
+.header-destinos,
+.header-itinerario {
+
+    padding: 40px 15px;
+}
+```
+
+}
+/* Pestaña activa del navbar */
+.navbar .nav-link.active {
+    color: #f0ad4e !important;
+    font-weight: bold;
+    border-bottom: 2px solid #f0ad4e;
+}
+/* Hover del navbar */
+.navbar .nav-link {
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd166 !important;
+}

@@ -1,0 +1,73 @@
+{
+  "destinos": [
+    {
+      "nombre": "Islas Flotantes de los Uros",
+      "categoria": "islas",
+      "descripcion": "Grupo de islas hechas completamente de totora, una planta que crece en las aguas poco profundas del Lago Titicaca.",
+      "imagen": "https://images.ecestaticos.com/ioyZV43E5n-GrTMi7pKGaxxVIDg=/236x0:2121x1414/1200x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F153%2F67b%2Fb5c%2F15367bb5c1f178d062732bd9c5e600fa.jpg",
+      "lat": -15.8131,
+      "lng": -69.9678
+    },
+    {
+      "nombre": "Isla Taquile",
+      "categoria": "islas",
+      "descripcion": "Reconocida mundialmente por su arte textil protegido por la UNESCO, donde los varones son los principales tejedores.",
+      "imagen": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80",
+      "lat": -15.7725,
+      "lng": -69.6844
+    },
+    {
+      "nombre": "Isla de Amantaní",
+      "categoria": "islas",
+      "descripcion": "Conocida por su impresionante belleza natural, hospitalidad y la maravillosa experiencia de turismo vivencial.",
+      "imagen": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=500&q=80",
+      "lat": -15.6631,
+      "lng": -69.7128
+    },
+    {
+      "nombre": "Complejo Arqueológico de Sillustani",
+      "categoria": "arqueologico",
+      "descripcion": "Antiguo cementerio preinca e inca que alberga gigantescas e imponentes torres funerarias de piedra llamadas chullpas.",
+      "imagen": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=500&q=80",
+      "lat": -15.7201,
+      "lng": -70.1587
+    },
+    {
+      "nombre": "Complejo Arqueológico Inca Uyo",
+      "categoria": "arqueologico",
+      "descripcion": "Famoso templo de la fertilidad ubicado en Chucuito, característico por sus particulares esculturas líticas.",
+      "imagen": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80",
+      "lat": -15.8402,
+      "lng": -70.0219
+    }
+  ],
+  "festividades": [
+    { "nombre": "Fiesta de la Candelaria", "mes": "Febrero" }
+  ],
+  "gastronomia": [
+  {
+    "nombre": "Trucha frita",
+    "descripcion": "Plato típico preparado con trucha fresca del Lago Titicaca acompañado de papas y arroz.",
+    "ingredientes": "Trucha, papa, arroz, ensalada",
+    "precio": 25.00
+  },
+  {
+    "nombre": "Chairo Puneño",
+    "descripcion": "Sopa tradicional del altiplano preparada con chuño, carne y verduras.",
+    "ingredientes": "Chuño, carne, papa, habas",
+    "precio": 18.50
+  },
+  {
+    "nombre": "Pachamanca",
+    "descripcion": "Carnes y tubérculos cocidos con piedras calientes bajo tierra.",
+    "ingredientes": "Carne, papa, habas, choclo",
+    "precio": 35.00
+  },
+  {
+    "nombre": "Mazamorra de Quinua",
+    "descripcion": "Postre nutritivo elaborado con quinua del altiplano puneño.",
+    "ingredientes": "Quinua, leche, canela, azúcar",
+    "precio": 12.00
+  }
+]
+}
